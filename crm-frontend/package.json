@@ -1,0 +1,18 @@
+{
+  "name": "crm-frontend",
+  "version": "1.0.0",
+  "description": "Easy CRM Frontend",
+  "scripts": {
+    "serve": "npx --yes @vue/cli-service serve --port 5174",
+    "build": "npx --yes @vue/cli-service build"
+  },
+  "dependencies": {
+    "axios": "^0.27.2",
+    "dayjs": "^1.11.7",
+    "echarts": "^5.4.2",
+    "element-ui": "^2.15.13",
+    "vue": "^2.6.14",
+    "vue-router": "^3.5.3",
+    "vuex": "^3.6.2"
+  }
+}
